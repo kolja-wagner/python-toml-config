@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tomlconfig"
+dynamic = ["version"]
+description = "A configparser inspired configuration system based on toml files."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text="MIT"}
+#license = "MIT"
+#license-files = ["LICENSE"]
+authors = [
+    { name = "Jan Kolja Wagner", email = "jan.kolja.wagner@posteo.de"}
+]
+keywords = ["toml", "config", "configparser"]
+
+#[project.urls]
+#Documentation = ""
+#Repository = ""
+
+[project.optional-dependencies]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["tomlconfig"]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "tomlconfig.__version__"}
