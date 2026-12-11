@@ -1,5 +1,7 @@
 __version__ = "0.1"
 
-from .config import TomlConfig, ConfigError
+from .utils import ConfigError, detect_user
+from .config import TomlConfig
 
-__all__ = [TomlConfig, ConfigError]
+
+__all__ = [TomlConfig, ConfigError, detect_user]
