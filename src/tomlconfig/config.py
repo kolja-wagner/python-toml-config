@@ -307,7 +307,7 @@ class TomlConfig:
         return self
     
     def show(self, level: int = logging.DEBUG) -> None:
-        self.logger.log(level, pformat(self.data))
+        self.logger.log(level, f"{type(self).__name__}({self.path}, active_user={self.active_user})\n" + pformat(self.data))
 
     def __getitem__(self, key: str) -> Any:
         if self.data is None:
