@@ -176,7 +176,7 @@ class TomlConfig:
             # Backwards compatibility with existing templates.
             "version": self.package_version,
             "user": user,
-            "user_id": user,
+            "user_name": user.split("_")[0],
             "profile": user,
         }
 

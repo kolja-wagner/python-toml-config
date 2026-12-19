@@ -3,14 +3,14 @@ requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "tomlconfig"
+name = "pipeline-toml-config"
 dynamic = ["version"]
 description = "A configparser inspired configuration system based on toml files."
 readme = "README.md"
 requires-python = ">=3.12"
-license = {text="MIT"}
-#license = "MIT"
-#license-files = ["LICENSE"]
+#license = {text="MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "Jan Kolja Wagner", email = "jan.kolja.wagner@posteo.de"}
 ]
