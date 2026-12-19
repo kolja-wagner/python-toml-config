@@ -16,9 +16,10 @@ authors = [
 ]
 keywords = ["toml", "config", "configparser"]
 
-#[project.urls]
-#Documentation = ""
-#Repository = ""
+[project.urls]
+Documentation = "https://toml-config.readthedocs.io/en/latest/"
+Repository = "https://github.com/kolja-wagner/python-toml-config"
+
 
 [project.optional-dependencies]
 

@@ -18,7 +18,7 @@ development of scientific data pipelines.
 You can find more information on
 
 * the `repository <https://github.com/kolja-wagner/python-toml-config>`_
-* the `documentation <https://python-pathchain.readthedocs.io/en/latest/>`_
+* the `documentation <https://toml-config.readthedocs.io/en/latest/>`_
 * the `PyPi page <https://pypi.org/project/pipeline-toml-config/>`_
 
 Indices and tables
@@ -27,3 +27,5 @@ Indices and tables
 * :ref:`genindex`
 * :ref:`modindex`
 * :ref:`search`
+
+

@@ -5,6 +5,8 @@ a toml base config structure, implementing commonly used methods for several pac
 To use within a package add this to the dependencies, and create your subclass. F.e.:
 
 ```python
+from tomlconfig import TomlConfig
+
 class MyConfig(ConfigToml):
     package_name = "my_package"
     package_version = "0.1"
@@ -22,3 +24,9 @@ class MyConfig(ConfigToml):
     def validate(self, user: str) -> Self:
         """ overwrite this method to validate a config file on load."""
 ```
+
+Find more information:
+
+- [the Github Repository](https://github.com/kolja-wagner/python-toml-config)
+- [the Documentation](https://toml-config.readthedocs.io/en/latest/)
+- [the PyPi page](https://pypi.org/project/pipeline-toml-config/)
